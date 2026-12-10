@@ -1,7 +1,7 @@
 ---
 title: Understanding AI Slop
 order: 1
-image: img/fruitslop.jpg
+image: img/fruitslop.png
 image_alt: Fruit AI slop in front of a PSU holding a sign saying we love DIGIT
 image_credit: Chatgpt generated
 # To add a main image, delete the "#" at the start of the next three lines:
@@ -9,11 +9,18 @@ image_credit: Chatgpt generated
 # image_alt: Describe the image for someone who can't see it
 # image_credit: Photo by Name, via Source
 ---
-Write a few sentences here that introduce your issue to a beginner. **Markdown works**
+<!--Write a few sentences here that introduce your issue to a beginner. **Markdown works**
 in this part: *italics*, lists, and [links to resources](https://www.w3.org/WAI/fundamentals/accessibility-principles/).
 
 Each section should link to at least one resource and say why it's worth a reader's time.
-### What is AI Slop
-AI slop is low-quality content made using artificial intelligence. It can include strange-looking images, unrealistic videos, repetitive stories, and misleading posts.
+-->
+### What is AI Slop?
+AI slop is low quality content made using artificial intelligence (AI). It can include strange looking images, unrealistic videos, repetitive stories, and misleading posts. 
 
-But it goes beyond just weird pictures and videos. AI can be used to edit videos to make it look like someone did something they never actually did or change their voice to make them say something they never said. This can easily fool people and spread false information. With AI becoming easier to access, it's important to know that not everything made with AI is AI slop.
+### What does AI Slop Look Like?
+What does AI Slop look like?
+AI slop comes in many different forms:
+1. AI generated images - Pictures created by AI that may have weird details, unrealistic objects, strange looking faces, or things that just don't make sense.
+2. AI generated videos - Videos that show unrealistic events, strange movements, or things happening that never actually happened.
+3. AI generated stories and posts - Stories or social media posts that are repetitive, made up, or created just to get people's attention.
+4. AI generated music - Songs, music, and voice recordings made with AI. This can also include songs that copy the voices or styles of real artists.
