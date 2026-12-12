@@ -3,7 +3,7 @@ title: Home
 layout: base.njk
 ---
 
-# Welcome to My Tech Issue Guide
+
 
 ## Understanding AI Slop
 
@@ -25,10 +25,4 @@ Explore what AI slop is, why it is spreading across the internet, how it affects
     </script>
   </template>
 
-</is-land>
-<is-land on:visible>
-  <template data-island>
-    <div id="scene-container"></div>
-    <script type="module" src="js/threeScene.js"></script>
-  </template>
 </is-land>

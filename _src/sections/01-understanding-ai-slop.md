@@ -20,7 +20,30 @@ AI slop is low quality content made using artificial intelligence (AI). It can i
 ### What does AI Slop Look Like?
 What does AI Slop look like?
 AI slop comes in many different forms:
-1. AI generated images - Pictures created by AI that may have weird details, unrealistic objects, strange looking faces, or things that just don't make sense.
-2. AI generated videos - Videos that show unrealistic events, strange movements, or things happening that never actually happened.
-3. AI generated stories and posts - Stories or social media posts that are repetitive, made up, or created just to get people's attention.
-4. AI generated music - Songs, music, and voice recordings made with AI. This can also include songs that copy the voices or styles of real artists.
+#### AI generated images
+
+Pictures created by AI that may have weird details, unrealistic objects, strange looking faces, or things that just don't make sense.
+
+<figure>
+<a href="#ice-cream"><img src="img/Ice-Cream.png" alt="people in ice cream shop" style="width: 300px; height: auto;"></a>
+</figure>
+
+<a href="#_" class="lightbox" id="ice-cream"><img src="img/Ice-Cream.png" alt="people in ice cream shop"></a>
+
+##### What Went Wrong
+
+* Extra fingers
+* Hair attached to ear instead of scalp
+* Misspelled words
+
+#### AI generated videos
+
+Videos that show unrealistic events, strange movements, or things happening that never actually happened.
+
+#### AI generated stories and posts
+
+Stories or social media posts that are repetitive, made up, or created just to get people's attention.
+
+#### AI generated music
+
+Songs, music, and voice recordings made with AI. This can also include songs that copy the voices or styles of real artists.

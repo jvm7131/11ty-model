@@ -7,11 +7,10 @@ AI also makes it quicker and easier to create a lot of content. People can gener
 
 <!--A second section. Copy this file, rename it, and change the front matter to make another. -->
 
-### Headings in a section start at three hashes
+<!--### Headings in a section start at three hashes 
 
-- One resource worth reading first
-- One tool worth trying
 
+-->
 <!--
 A second image inside a section is plain HTML. Don't indent the tags, and write
 HTML (not Markdown) between them. Delete the comment marks to use it:
