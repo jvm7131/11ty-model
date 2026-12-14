@@ -116,3 +116,63 @@ section ul li {
 figure a img {
     cursor: zoom-in;
 }
+
+/* Nav bar */
+.second-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #001F54;
+}
+
+.second-nav a {
+  color: #FFFFFF;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.second-nav a:hover {
+  background-color: #00E5FF;
+  color: #0B0B0F;
+}
+
+/* Gallery buttons */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filters button {
+  font: inherit;
+  color: #FFFFFF;
+  background: transparent;
+  border: 2px solid #FF008C;
+  border-radius: 25px;
+  padding: 6px 18px;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  border-color: #00E5FF;
+}
+
+.filters button.on {
+  background-color: #FF008C;
+  color: #0B0B0F;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Gallery images */
+.topic {
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.topic img {
+  max-width: 14rem;
+  margin: 0.5rem;
+  border-radius: 15px;
+}
