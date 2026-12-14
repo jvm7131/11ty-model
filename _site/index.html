@@ -18,19 +18,29 @@
 
     <h2>Understanding AI Slop</h2>
 <p>Explore what AI slop is, why it is spreading across the internet, how it affects viewers and creators, and how to recognize it.</p>
+<h2>Quick: what's your guess?</h2>
+<p>What percentage of videos shown to a brand-new YouTube account do you think are AI slop?</p>
+<label for="guess">Your guess: <output id="shown">50</output>%</label>
+<input id="guess" type="range" value="50" oninput="document.getElementById('shown').textContent = this.value">
+<button type="button" onclick="document.getElementById('result').textContent = 'You guessed ' + document.getElementById('guess').value + '%. The study found more than 20%. Where AI goes next is still a choice, and people can influence it.'">Show me</button>
+<p id="result" aria-live="polite"></p>
 <p><a href="guide.html">View My AI Slop Guide</a></p>
-<is-land on:visible>
-  <div id="counter" v-scope="{ count: 0 }">
-    <p>Count: <span v-text="count"></span></p>
-    <button @click="count++">Add one</button>
-  </div>
-  <template data-island>
-    <script type="module">
-      import { createApp } from './js/petite-vue.js'
-      createApp().mount('#counter')
-    </script>
-  </template>
-</is-land>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://futurism.com/artificial-intelligence/trump-ai-video-fake-attack">US Military in Chaos as Trump Shares AI Video of Nonexistent Attack on Iran</a></li>
+<li><a href="https://www.thequint.com/news/webqoof/ai-generated-video-shows-volcanic-eruption-in-indonesia-false-claim-fact-check">Fact-Check: AI-Generated Video Falsely Shared To Show Volcanic Eruption in Indonesia</a></li>
+<li><a href="https://www.12news.com/video/news/politics/az-lawmaker-weighs-lawsuit-over-ai-generated-image/75-f00fa165-b0de-483b-b3a8-f39b36544653">AZ lawmaker weighs lawsuit over AI-generated image | 12news.com</a></li>
+<li><a href="">Using generative AI for images and videos</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11236742/">Mobile phone short video use negatively impacts attention functions: an EEG study</a></li>
+<li><a href="https://ijcrt.org/papers/IJCRT25A3097.pdf">IJRTI</a></li>
+<li><a href="">Generative AI, Media, and Society</a></li>
+<li><a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1805541/full">Frontiers | AI virtual digital human influencers vs. human influencers: the impact of health short videos on older adults' cognition and attitude</a></li>
+<li><a href="https://ezaccess.libraries.psu.edu/login?url=https://doi.org/10.1007/978-3-031-89037-6">Artificial Media: Emerging Trends in Narratives, Education and Creative Practice</a></li>
+<li><a href="http://arxiv.org/abs/2601.08768">AI as Entertainment</a></li>
+</ul>
+<p><a href="https://www.zotero.org/groups/6650817/the_rise_of_ai_slope/library">Browse my full Zotero library</a></p>
+<h3>How I used AI</h3>
+<p>I used Claude (AI) troubleshoot errors .</p>
 
 
     <footer>
@@ -40,7 +50,7 @@
         
         &middot;
         <strong>Site last built:</strong>
-        <time class="fmt-date" datetime="2026-12-14T07:31:38.684Z">2026-12-14T07:31:38.684Z</time>
+        <time class="fmt-date" datetime="2026-12-14T07:51:43.408Z">2026-12-14T07:51:43.408Z</time>
     </footer>
 
     <is-land on:visible>
