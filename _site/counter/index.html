@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Counter</title>
     <link rel="stylesheet" href="CSS/styles.css">
-  <script type="module" src="js/is-land.js"></script>
+    <script type="module" src="js/is-land.js"></script>
 </head>
 <body>
 
@@ -28,6 +28,27 @@
     </script>
   </template>
 </is-land>
+
+    <footer>
+        <strong>Page last updated:</strong>
+        
+            <time class="fmt-date" datetime="2026-12-12T13:58:25-05:00">2026-12-12T13:58:25-05:00</time>
+        
+        &middot;
+        <strong>Site last built:</strong>
+        <time class="fmt-date" datetime="2026-12-14T07:31:38.684Z">2026-12-14T07:31:38.684Z</time>
+    </footer>
+
+    <is-land on:visible>
+        <template data-island>
+            <script type="module">
+                const fmt = new Intl.DateTimeFormat(undefined, { dateStyle: "medium", timeStyle: "short" });
+                document.querySelectorAll("time.fmt-date").forEach((el) => {
+                    el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+                });
+            </script>
+        </template>
+    </is-land>
 
 </body>
 </html>
